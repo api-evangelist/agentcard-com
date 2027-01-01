@@ -64,5 +64,174 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Agentcard is a company surfaced via the API Evangelist harvest backlog (source: tag-qc-web) and added to the network as a stub for full-pipeline profiling.
-- https://agentcard.com
+Agentcard provides payment infrastructure that lets AI agents buy things online. Its products include Vault (securely storing customers' own cards so agents can make purchases approved with a passkey, Face ID or voice), Issuing (prepaid and commercial virtual cards for agents), Voice, and opencommerce, a buy tool for agents. It serves consumer apps, B2B companies and crypto teams building agents, publishes a developer API with documentation at docs.agentcard.com, and is backed by Y Combinator, Peak XV and Fin Capital.
+
+**Areas:** Company · Payments · AI Agents · Agentic Commerce · Virtual Cards · Card Issuing · Fintech
+
+## Agentcard on APIs.io
+
+Everything profiled for Agentcard is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/agentcard-com/](https://apis.io/providers/agentcard-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (15)
+
+- [Agentcard Authentication API](https://apis.io/apis/agentcard-com/agentcard-com-authentication-api/) — Exchange your client credentials for a platform access token, and introspect what a token acts as.
+- [Agentcard Cards API](https://apis.io/apis/agentcard-com/agentcard-com-cards-api/) — The Cards API from Agentcard, for cards.
+- [Agentcard Company wallet API](https://apis.io/apis/agentcard-com/agentcard-com-company-wallet-api/) — The Company wallet API from Agentcard, for company wallet.
+- [Agentcard Connect API](https://apis.io/apis/agentcard-com/agentcard-com-connect-api/) — Connect a user to your platform: send a one-time code, verify it, record consent, and keep the connection alive.
+- [Agentcard Identity verification API](https://apis.io/apis/agentcard-com/agentcard-com-identity-verification-api/) — Verify a connected user's identity: upload their ID, submit any extra fields we ask for, then show a short face scan.
+- [Agentcard OpenCommerce carts API](https://apis.io/apis/agentcard-com/agentcard-com-opencommerce-carts-api/) — Save a selection and edit it before checkout.
+- [Agentcard OpenCommerce checkouts API](https://apis.io/apis/agentcard-com/agentcard-com-opencommerce-checkouts-api/) — Create and follow a checkout for one connected shopper.
+- [Agentcard OpenCommerce items API](https://apis.io/apis/agentcard-com/agentcard-com-opencommerce-items-api/) — Find offers, verify the selection and read search pages.
+- [Agentcard OpenCommerce stores API](https://apis.io/apis/agentcard-com/agentcard-com-opencommerce-stores-api/) — Find pickup or delivery locations.
+- [Agentcard Search API](https://apis.io/apis/agentcard-com/agentcard-com-search-api/) — The Search API from Agentcard, for search.
+- [Agentcard Transactions API](https://apis.io/apis/agentcard-com/agentcard-com-transactions-api/) — The Transactions API from Agentcard, for transactions.
+- [Agentcard User balance API](https://apis.io/apis/agentcard-com/agentcard-com-user-balance-api/) — The User balance API from Agentcard, for user balance.
+- [Agentcard Users API](https://apis.io/apis/agentcard-com/agentcard-com-users-api/) — The Users API from Agentcard, for users.
+- [Agentcard Utilities API](https://apis.io/apis/agentcard-com/agentcard-com-utilities-api/) — The Utilities API from Agentcard, for utilities.
+- [Agentcard Wallet transfers API](https://apis.io/apis/agentcard-com/agentcard-com-wallet-transfers-api/) — The Wallet transfers API from Agentcard, for wallet transfers.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Agentcard Agentic Access](https://apis.io/agentic-access/agentcard-com/agentcard-com-agentic-access/)
+
+#### JSON Schema (10)
+
+The data models the API reads and writes.
+
+- [Channel](https://apis.io/schemas/agentcard-com/agentcard-com-channel/)
+- [CommerceCheckout](https://apis.io/schemas/agentcard-com/agentcard-com-commerce-checkout/)
+- [CreateCommerceCheckout](https://apis.io/schemas/agentcard-com/agentcard-com-create-commerce-checkout/)
+- [Item](https://apis.io/schemas/agentcard-com/agentcard-com-item/)
+- [ItemSearchRequest](https://apis.io/schemas/agentcard-com/agentcard-com-item-search-request/)
+- [KycState](https://apis.io/schemas/agentcard-com/agentcard-com-kyc-state/)
+- [Shopper](https://apis.io/schemas/agentcard-com/agentcard-com-shopper/)
+- [Transaction](https://apis.io/schemas/agentcard-com/agentcard-com-transaction/)
+- [Vendor](https://apis.io/schemas/agentcard-com/agentcard-com-vendor/)
+- [WalletTransfer](https://apis.io/schemas/agentcard-com/agentcard-com-wallet-transfer/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Agentcard Com Context](https://apis.io/jsonld/agentcard-com/agentcard-com-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Agentcard Openapi Overlay](https://apis.io/overlays/agentcard-com/agentcard-com-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Agentcard API Rules](https://apis.io/rules/agentcard-com/agentcard-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Agentcard Authentication](https://apis.io/security/agentcard-com/agentcard-com-authentication/)
+- [Agentcard Domain Security](https://apis.io/security/agentcard-com/agentcard-com-domain-security/)
+- [Agentcard Vulnerability Disclosure](https://apis.io/security/agentcard-com/agentcard-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Agentcard Plans Pricing](https://apis.io/plans/agentcard-com/agentcard-com-plans-pricing/)
+
+#### Rate limits (2)
+
+Published request limits.
+
+- [Agentcard Rate Limits](https://apis.io/rate-limits/agentcard-com/agentcard-com-rate-limits/)
+- [Agentcard V3 Rate Limits](https://apis.io/rate-limits/agentcard-com/agentcard-com-v3-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://agentcard.com)
+- [Documentation](https://docs.agentcard.com)
+- [Getting started](https://agentcard.com/get-started)
+- [API reference](https://docs.agentcard.com/api-reference/overview)
+- [Pricing](https://agentcard.com/pricing)
+- [Changelog](https://agentcard.com/updates)
+- [Blog](https://agentcard.com/blog)
+- [Trust centre](https://app.vanta.com/agentcard.sh/trust/8t52k9fqhneqwt4y2jpvmn)
+- [Terms of service](https://agentcard.com/terms)
+- [Privacy policy](https://agentcard.com/privacy)
+- [Status](https://status.agentcard.com)
+
+## API Evangelist rating
+
+**Kin Score 73.1** — exemplar · rubric 0.42.1 · scored 2027-01-01
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 69.8 |
+| Contract governance | 79.1 |
+| Operational transparency | 63.8 |
+| Developer ergonomics | 71.4 |
+| Access clarity | 65.5 |
+
+**Agent readiness 55.1** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | self |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | three_quarters (partial credit) |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+
+**Regulatory alignment 34.6** — Payments
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/agentcard-com/](https://apis.io/providers/agentcard-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Agentcard: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/agentcard-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
